@@ -1,0 +1,6 @@
+<<<<<<< HEAD
+hi hello!
+
+=======
+SXakdjfkajsdklfjajsajdjkfjajksdjfkjasdkl;jf;kasdjfkajsjkdfkj
+>>>>>>> feature-branch
